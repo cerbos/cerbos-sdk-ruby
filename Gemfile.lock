@@ -11,7 +11,6 @@ GEM
   specs:
     ast (2.4.3)
     base64 (0.3.0)
-    bigdecimal (4.1.3)
     commonmarker (2.10.1)
       rb_sys (~> 0.9)
     commonmarker (2.10.1-aarch64-linux)
@@ -24,60 +23,51 @@ GEM
     diff-lcs (1.6.2)
     dotenv (3.2.0)
     erb (6.0.7)
-    google-protobuf (4.36.2)
-      bigdecimal
+    google-protobuf (4.37.1)
       rake (~> 13.3)
-    google-protobuf (4.36.2-aarch64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.1-aarch64-linux-gnu)
       rake (~> 13.3)
-    google-protobuf (4.36.2-aarch64-linux-musl)
-      bigdecimal
+    google-protobuf (4.37.1-aarch64-linux-musl)
       rake (~> 13.3)
-    google-protobuf (4.36.2-arm64-darwin)
-      bigdecimal
+    google-protobuf (4.37.1-arm64-darwin)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.1-x86-linux-gnu)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86-linux-musl)
-      bigdecimal
+    google-protobuf (4.37.1-x86-linux-musl)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-darwin)
-      bigdecimal
+    google-protobuf (4.37.1-x86_64-darwin)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-linux-gnu)
-      bigdecimal
+    google-protobuf (4.37.1-x86_64-linux-gnu)
       rake (~> 13.3)
-    google-protobuf (4.36.2-x86_64-linux-musl)
-      bigdecimal
+    google-protobuf (4.37.1-x86_64-linux-musl)
       rake (~> 13.3)
     googleapis-common-protos-types (1.25.0)
       google-protobuf (~> 4.26)
-    grpc (1.85.4)
+    grpc (1.86.0)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-aarch64-linux-gnu)
+    grpc (1.86.0-aarch64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-aarch64-linux-musl)
+    grpc (1.86.0-aarch64-linux-musl)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-arm64-darwin)
+    grpc (1.86.0-arm64-darwin)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-x86-linux-gnu)
+    grpc (1.86.0-x86-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-x86-linux-musl)
+    grpc (1.86.0-x86-linux-musl)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-x86_64-darwin)
+    grpc (1.86.0-x86_64-darwin)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-x86_64-linux-gnu)
+    grpc (1.86.0-x86_64-linux-gnu)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
-    grpc (1.85.4-x86_64-linux-musl)
+    grpc (1.86.0-x86_64-linux-musl)
       google-protobuf (>= 3.25, < 5.0)
       googleapis-common-protos-types (~> 1.0)
     io-console (0.9.5)
@@ -86,13 +76,13 @@ GEM
       prism (>= 1.3.0)
       rdoc (>= 4.0.0)
       reline (>= 0.4.2)
-    json (3.2.0)
-    jwt (3.3.1)
+    json (3.3.1)
+    jwt (3.5.0)
       base64
     language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
     logger (1.7.0)
-    openssl (4.0.2)
+    openssl (4.1.0)
     parallel (2.3.0)
     parser (3.3.14.0)
       ast (~> 2.4.1)
@@ -100,13 +90,13 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
-    prism (2.1.0-aarch64-linux-gnu)
-    prism (2.1.0-aarch64-linux-musl)
-    prism (2.1.0-arm64-darwin)
-    prism (2.1.0-x86_64-darwin)
-    prism (2.1.0-x86_64-linux-gnu)
-    prism (2.1.0-x86_64-linux-musl)
+    prism (2.3.0)
+    prism (2.3.0-aarch64-linux-gnu)
+    prism (2.3.0-aarch64-linux-musl)
+    prism (2.3.0-arm64-darwin)
+    prism (2.3.0-x86_64-darwin)
+    prism (2.3.0-x86_64-linux-gnu)
+    prism (2.3.0-x86_64-linux-musl)
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
@@ -166,7 +156,7 @@ GEM
       regexp_parser (>= 2.0)
       rubocop (~> 1.86, >= 1.86.2)
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
+    rubyzip (3.9.0)
     standard (1.57.0)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.0)
@@ -184,7 +174,7 @@ GEM
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
     webrick (1.9.2)
-    yard (0.9.45)
+    yard (0.9.47)
 
 PLATFORMS
   aarch64-linux-gnu
@@ -218,7 +208,6 @@ DEPENDENCIES
 CHECKSUMS
   ast (2.4.3) sha256=954615157c1d6a382bc27d690d973195e79db7f55e9765ac7c481c60bdb4d383
   base64 (0.3.0) sha256=27337aeabad6ffae05c265c450490628ef3ebd4b67be58257393227588f5a97b
-  bigdecimal (4.1.3) sha256=61ebe1e5e559bdc3cc6f2c0ee7f427321fc838f59611c294356eb04d6e21cf66
   bundler (4.0.23) sha256=407ba8a1d928f412847f819aa5f8b6aef7c59fb51feb517112af8a165487287b
   cerbos (0.14.0)
   commonmarker (2.10.1) sha256=924a972223dab8701cd01ed66bb5fda208ad17a4a566c0b7cdc4a78772e9f845
@@ -232,44 +221,44 @@ CHECKSUMS
   diff-lcs (1.6.2) sha256=9ae0d2cba7d4df3075fe8cd8602a8604993efc0dfa934cff568969efb1909962
   dotenv (3.2.0) sha256=e375b83121ea7ca4ce20f214740076129ab8514cd81378161f11c03853fe619d
   erb (6.0.7) sha256=c5ca6dc25b0ef974a44dc8f59fe847577122483b1968a38dec305c60bf91ee92
-  google-protobuf (4.36.2) sha256=2f8daff50ae14aad36ab0ccdcf284065fa71d726c444efe114e6db82ffe62494
-  google-protobuf (4.36.2-aarch64-linux-gnu) sha256=c3279ec6eaa59f6ed6276eda2a33cffb4306471183ab79a332e698b8564f5169
-  google-protobuf (4.36.2-aarch64-linux-musl) sha256=0772c9dde1e6dce9a6b44d1d35c28c29adee99d9bd6aff5e21840daeb22161ce
-  google-protobuf (4.36.2-arm64-darwin) sha256=f70d810e6bbab9d8ad9c1d5fd685a21de4c10ad3ad32efb9455e17e5b1286917
-  google-protobuf (4.36.2-x86-linux-gnu) sha256=ffcd06d49bffca24afff18c900dd61a51ea3028d43c47d0d9621d00bf38a5866
-  google-protobuf (4.36.2-x86-linux-musl) sha256=e1afec03babd73c9117cc09d5fc2a98dfef37a414bfd8a4d0ceaac7bd66fc028
-  google-protobuf (4.36.2-x86_64-darwin) sha256=8d1bd2a344f7f589703b202ad2ee4cca8ef731b4ced45782ef92d385967384ba
-  google-protobuf (4.36.2-x86_64-linux-gnu) sha256=d25a820873e423f1d209ae8c672a4a28b019e2429debd0901d26670a0b4e14db
-  google-protobuf (4.36.2-x86_64-linux-musl) sha256=0fa17686c896da96a60a705e56ddc7d4ff56413f52787c655bd4c9fb33ffe14f
+  google-protobuf (4.37.1) sha256=51d3eb0a10ca20ce61eb2eaafcf6a0c8c506e0ae6952dc81bf7ba9ff9532f48a
+  google-protobuf (4.37.1-aarch64-linux-gnu) sha256=ad28eda4f9c6003536961cdcc36142e8256a8cd5f278133249c40b920ca3b967
+  google-protobuf (4.37.1-aarch64-linux-musl) sha256=c453e2fe14d559e6fdc80898f9f1e3e0087fd53879b1eafb020a1af37639e891
+  google-protobuf (4.37.1-arm64-darwin) sha256=b207b982ccd6faadf6b9b06273b71e0eefac67532f744c9596a66cf2b2488c5c
+  google-protobuf (4.37.1-x86-linux-gnu) sha256=8697ec8f0065246577a12522722bd62be04586642014bef2ae4048459ea8fb88
+  google-protobuf (4.37.1-x86-linux-musl) sha256=b64a768d7f7bb3b2295b24fff70fe91f6a870911bf0c60958efc3053477c9928
+  google-protobuf (4.37.1-x86_64-darwin) sha256=d2bfc180494ff4a0243533359176c775c2ecf91332bc3dfe6c371a2131b26c18
+  google-protobuf (4.37.1-x86_64-linux-gnu) sha256=dbfec358670257ab0aa7f4455404e88b5253d592af8c84b8243161d7d420c1ea
+  google-protobuf (4.37.1-x86_64-linux-musl) sha256=4d4aecac0da770ca5ac7dbd8732c64d7dc2d1d9a1a4f811e4f22bb7b1794cafb
   googleapis-common-protos-types (1.25.0) sha256=3eac7998e9e52f506d5a68d944284b8d2f6d65d744ab92a0cdd269198a009d15
-  grpc (1.85.4) sha256=70d30bbafb28ae48ba28444779a23c73cfdef71ffaf9c7507adaf6c9161e9145
-  grpc (1.85.4-aarch64-linux-gnu) sha256=ecfee67c9959c0b316cf9e775b064f747df4871dd7f2acfb226cdbe80316ca22
-  grpc (1.85.4-aarch64-linux-musl) sha256=e8dfe871afdeb428487d629736304114617765f642bb5b11eba5b468fe13976e
-  grpc (1.85.4-arm64-darwin) sha256=a9a76ff829d6a62d4fa3e0aa7de0227d9de7319a460b02ebc28698f25fd4872a
-  grpc (1.85.4-x86-linux-gnu) sha256=dc4a841fc84939a9561fe0b3f4a19fb7fa234237fb72dc1b113f41325164947d
-  grpc (1.85.4-x86-linux-musl) sha256=68401e5c159d458072cb100c005e289ab17f895bf3b8a1311648e55613f9a024
-  grpc (1.85.4-x86_64-darwin) sha256=3175c47285ad1df2584e2fa3e4cf10d3f71c9c91e9e9a6cc6d338914d8dfeccf
-  grpc (1.85.4-x86_64-linux-gnu) sha256=e917d5625960397827eca2a3a5b2ed4654c680438879abf972c6694fa362c614
-  grpc (1.85.4-x86_64-linux-musl) sha256=d33a1c84f6d1372bd75d64f5ad3388dc4b3d1f0c1e22add6334977e55a22ad76
+  grpc (1.86.0) sha256=cb71692a66c10086ba6909ee910620aa9154cf38352a9b03585f748234a1e8ee
+  grpc (1.86.0-aarch64-linux-gnu) sha256=cae79eb3f728b4ecdbdec8662ee425852f9bafe8ee96c3b2f65be3fc40762b93
+  grpc (1.86.0-aarch64-linux-musl) sha256=8247d355ae1b78af5fa8094b6068e1fbd60a0c75495003c06826aaeb5c3c5fda
+  grpc (1.86.0-arm64-darwin) sha256=4a04fa26820e0514c1b94688f7e7f832c2cfc1f8836dd5624a2afc5c140e5e2b
+  grpc (1.86.0-x86-linux-gnu) sha256=82025407a4d831ed89cc82ae6fed762a4f8fde2009dbaeb4d04f18aeac040fec
+  grpc (1.86.0-x86-linux-musl) sha256=f6e54a34306f3359a3ad89fce981a3be250b9242116cb0fa3fe0bc62f2cff023
+  grpc (1.86.0-x86_64-darwin) sha256=6491bb7918c8719f13e5c807666a4a7a4f8a8d320130f5ebd0566a76585044ef
+  grpc (1.86.0-x86_64-linux-gnu) sha256=b6089aa9c38370f36ace6350fb80ca71659ad730badbdd9d1b09d34d20a2aaba
+  grpc (1.86.0-x86_64-linux-musl) sha256=d8db1c9b485ca5e9fe93b75a46e7f133c309c1fc93c4ed9885f9a89438eb5d14
   io-console (0.9.5) sha256=83dd9bbf4c4680416629245b39cd4212eb5f4d9a4ea91804870c1f6b846414d5
   irb (1.19.0) sha256=55ee56acbdd6c9fe06a2e6909f46a24e5c41f45f16906bab04e8049cf46f1d27
-  json (3.2.0) sha256=4a4e222a9ee6ffb296ab3171b6b39d85fec83afc4e7b57eee17edf68c74aec87
-  jwt (3.3.1) sha256=d3f8f74f2a4ba373e0ebf6b756858567a6ce4d2fd150c126f91b82bd1f924d03
+  json (3.3.1) sha256=004ae4a1c1b110632839e176f9307b9fba95852ec92b27fbfe897e09db94ba04
+  jwt (3.5.0) sha256=ae3eee40256437d0109098107a46c97e7593a39c0f54a2a2dae7eec172eea6ef
   language_server-protocol (3.17.0.6) sha256=5ef2c0c138f8267e1bc631d3328347d354f96724b0af22f2c79516120443b7f0
   lint_roller (1.1.0) sha256=2c0c845b632a7d172cb849cc90c1bce937a28c5c8ccccb50dfd46a485003cc87
   logger (1.7.0) sha256=196edec7cc44b66cfb40f9755ce11b392f21f7967696af15d274dde7edff0203
-  openssl (4.0.2) sha256=1037ad2868ae58df9ad917891c0c0f9815a1172f6846d4bcdd508e4c2ee747c2
+  openssl (4.1.0) sha256=b5e2d34361ff57a5d8d66ca998da106c07810af57c95b840a470edd65bf2f207
   parallel (2.3.0) sha256=f75a3e904101ce6a1ccb6b8dc800cbafd42166d83330192438dcf29395167a6f
   parser (3.3.14.0) sha256=62f8f76af7b919425ee2d811880e9dcb8011ab40bfd59970dfb583141697e58f
   pp (0.6.4) sha256=dfcb0fce700c41456265922884f9fe195d7fbb0674a3578e6c0f69588e82b570
   prettyprint (0.2.1) sha256=d555d57ea6d7cf001d4774b693546a6bd88bec1e778ddffb5c60b68ceec4b7d4
-  prism (2.1.0) sha256=1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3
-  prism (2.1.0-aarch64-linux-gnu) sha256=808dddc72def68e1a0463689414c97e0ba211938eddbab05387a4844aa2b3ec2
-  prism (2.1.0-aarch64-linux-musl) sha256=dd1a0732620c1e575dabb07a297a62911fabd72f8e20ce850b522a866f877930
-  prism (2.1.0-arm64-darwin) sha256=2d0c2e3e011cfd89c041940907d3ff3def379d7b0f2ba158d1d42238e8ad8afc
-  prism (2.1.0-x86_64-darwin) sha256=6c645d8e6afc742956c7518220ce5106367727c4d9980ac9ab386d55004ddab4
-  prism (2.1.0-x86_64-linux-gnu) sha256=b2b647afce09551e650b8bb3e2fc91d7d73d392a09534ca307ec0d619c33bfd4
-  prism (2.1.0-x86_64-linux-musl) sha256=249f45981726923e259b927902246219fa25ad10a76f43849c9aee1a3d3ec5b8
+  prism (2.3.0) sha256=1a12f07cfc8627ae13036759d3b02347752badaadd596a2e98b88d12f38d3ad3
+  prism (2.3.0-aarch64-linux-gnu) sha256=ff27b3b05bed81018e58ea5f2ecf581105e1e674364317e917546146d559a4d6
+  prism (2.3.0-aarch64-linux-musl) sha256=db53559b8d4ae4c750155a6a5832ebab2ed8ca39733b7aadf8faeab87688ba70
+  prism (2.3.0-arm64-darwin) sha256=eb3e9d3553ab777df9551da6f98490b5235f3823ad42dc8704a58c007bd32c04
+  prism (2.3.0-x86_64-darwin) sha256=0d4c420f30979e0f4596f154627b8b869df1e0a01676887059185c227463ab78
+  prism (2.3.0-x86_64-linux-gnu) sha256=c8773b11d91c60c8dd93d5933fe964cea754b0450dfa968456fa559bb8653839
+  prism (2.3.0-x86_64-linux-musl) sha256=e431e11aa598aef88563449db6f58bb60217634be1721f662af8d8a3e4d4261c
   racc (1.8.1) sha256=4a7f6929691dbec8b5209a0b373bc2614882b55fc5d2e447a21aaa691303d62f
   rainbow (3.1.1) sha256=039491aa3a89f42efa1d6dec2fc4e62ede96eb6acd95e52f1ad581182b79bc6a
   rake (13.4.2) sha256=cb825b2bd5f1f8e91ca37bddb4b9aaf345551b4731da62949be002fa89283701
@@ -290,7 +279,7 @@ CHECKSUMS
   rubocop-rake (0.7.1) sha256=3797f2b6810c3e9df7376c26d5f44f3475eda59eb1adc38e6f62ecf027cbae4d
   rubocop-rspec (3.10.2) sha256=0b3e2ecc592cd10ecbf0095bb58d1e357905276e069643523cc19eb7495f65e2
   ruby-progressbar (1.13.0) sha256=80fc9c47a9b640d6834e0dc7b3c94c9df37f08cb072b7761e4a71e22cff29b33
-  rubyzip (3.7.0) sha256=65c19294da75297a939006f3516deacc33185fbd721ff1954f7a231db6d3e121
+  rubyzip (3.9.0) sha256=e5087dd0f4604ae37a55b09b6f9fdc88b276e7c8fe057137591693da5639bf90
   standard (1.57.0) sha256=4a65ea92421fbaf77fb54da91e16093cf79b335b8f62c35aaa3dd714c8592858
   standard-custom (1.0.2) sha256=424adc84179a074f1a2a309bb9cf7cd6bfdb2b6541f20c6bf9436c0ba22a652b
   standard-performance (1.9.0) sha256=49483d31be448292951d80e5e67cdcb576c2502103c7b40aec6f1b6e9c88e3f2
@@ -298,7 +287,7 @@ CHECKSUMS
   unicode-display_width (3.3.0) sha256=4b7aa66a4b11db50f6f7e98411215cd0dd10eaecb665d36eec5bcacb3fa0b613
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
   webrick (1.9.2) sha256=beb4a15fc474defed24a3bda4ffd88a490d517c9e4e6118c3edce59e45864131
-  yard (0.9.45) sha256=52e211493f7cb8a3ebf7e104a25a1e73937a3103092545d34cb88fafebb3dc51
+  yard (0.9.47) sha256=5da92c42b3846ba34185dc70c78d3be5396d2d62f59521b59674e65a1c33af1f
 
 BUNDLED WITH
   4.0.23
